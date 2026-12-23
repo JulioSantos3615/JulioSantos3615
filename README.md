@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+### Contactos
+- **Email Pessoal:** [jhrs3615@gmail.com](mailto:jhrs3615@gmail.com)
+- **Email Institucional:** [ispg2024100781@ispgaya.pt](mailto:ispg2024100781@ispgaya.pt)
+- **LinkedIn:** [Júlio Santos](https://www.linkedin.com/in/júlio-santos-413812452)
+
+
 <!--
 **JulioSantos3615/JulioSantos3615** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
